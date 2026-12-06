@@ -1,0 +1,13 @@
+# MATLAB generated outputs
+SelectedDesign_Settings_Final.csv
+SelectedDesign_LoadComparison.csv
+SelectedDesign_OneAtATimeTolerance.csv
+DesignRevision_Comparison.csv
+DesignA_NominalFeasibleCandidates_Final.csv
+DesignB_NominalFeasibleCandidates_Final.csv
+DesignA_RobustCandidates_Final.csv
+DesignB_RobustCandidates_Final.csv
+ECE2108_Figure1_Design_Comparison.png
+ECE2108_Figure2_Load_Variation.png
+*.asv
+*.m~
